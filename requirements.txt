@@ -1,0 +1,8 @@
+mss
+opencv-python
+numpy
+psutil
+pywin32
+PySide6
+requests
+pytest
